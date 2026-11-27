@@ -6,7 +6,7 @@
 
 * **Luan Melo** — *Instituto Federal Goiano, Iporá, GO, Brazil*
 
-* **Thamer Horbylon Nascimento** — *Instituto Federal Goiano, Iporá, GO, Brazil; Instituto de Informática, Universidade Federal de Goiás, Goiânia, GO, Brazil*
+* **Thamer Horbylon Nascimento** — *Instituto Federal Goiano, Iporá, GO, Brazil*
 
 ## Key Features
 
